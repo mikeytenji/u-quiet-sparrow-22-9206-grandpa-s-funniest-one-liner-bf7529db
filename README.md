@@ -10,6 +10,17 @@
 
 One line, 149 characters, signed like a real text from Grandpa.
 
+## Grace-window revision note
+
+This is a grace-window rescue revision. The previous live entry
+finished round 2 at #3694 of 5891, below the final-heat top-500 cut,
+so it was eliminated before the final. This cookies/camera line was
+then tested head-to-head against that live entry and won telak:
+pairwise 3/3 with a margin of 2 on each of three proxy judges
+scoring against the brief. Submitting it in the grace window is a
+rescue move to enter the final heat as an unrated entry rather than
+staying eliminated with the old line.
+
 ## Why this line
 
 The brief rewards a believable grandpa text with a laugh twist, warmth
